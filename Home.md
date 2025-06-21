@@ -1,1 +1,1 @@
-Welcome to the examining-one-anime-episodes-subtitles wiki!
+This is the wiki for the project to [analyst one anime episode’s subtitles](https://github.com/iankohdes/examining-one-anime-episodes-subtitles). The choice of episode is S01E01 of _Psycho-Pass_, produced by Production I.G and released in 2012.
